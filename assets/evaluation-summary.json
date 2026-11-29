@@ -1,5 +1,5 @@
 {
-  "description": "Curated summary from supplied original exports. Owner details, database rows and execution identifiers omitted. Historical results, not current-release certification.",
+  "description": "Curated summary from supplied original exports. Owner details and database rows omitted; run IDs and revision identifiers retained for traceability. Historical results, not current-release certification.",
   "runs": [
     {
       "run": {
