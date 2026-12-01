@@ -41,6 +41,10 @@
 @media(max-width:760px){.data-sources{padding:21px}.data-source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.future-content{grid-template-columns:1fr;gap:12px}.future-main{padding:8px 0}.future-flow{padding:14px}}
 @media(max-width:430px){.data-source-grid,.future-inputs{grid-template-columns:1fr}}
 
+/* Clear, direct outbound source links for future concepts. */
+.future-source{color:#355d43;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:600}
+.future-source:hover,.future-source:focus-visible{color:#173e29;text-decoration-thickness:2px}
+
 /* Separate proposed directions while retaining the same responsive workflow layout. */
 .future-next{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
 .future-next .future-content{margin-top:0}
