@@ -41,6 +41,12 @@
 @media(max-width:760px){.data-sources{padding:21px}.data-source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.future-content{grid-template-columns:1fr;gap:12px}.future-main{padding:8px 0}.future-flow{padding:14px}}
 @media(max-width:430px){.data-source-grid,.future-inputs{grid-template-columns:1fr}}
 
+/* Separate proposed directions while retaining the same responsive workflow layout. */
+.future-next{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
+.future-next .future-content{margin-top:0}
+.future-next>.small-note{font-size:11px;line-height:1.85;margin-top:22px}
+@media(max-width:760px){.future-next{margin-top:36px;padding-top:26px}}
+
 /* Concise privacy-conscious design note for proposed role recommender. */
 .future-privacy{margin-top:30px;padding:24px 27px;border:1px solid var(--line);border-radius:7px;background:#fafaf5}
 .future-privacy .mono{font-size:9px;letter-spacing:.65px;color:#617957}
